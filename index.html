@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0e12">
+<title>30 Day Map Challenge · Shelly Elbaz</title>
+<meta name="description" content="Maps by Shelly Elbaz for the #30DayMapChallenge, 2025 and 2026">
+<link rel="canonical" href="https://geose.github.io/30daymapchallenge/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://geose.github.io/30daymapchallenge/">
+<meta property="og:title" content="30 Day Map Challenge · Shelly Elbaz">
+<meta property="og:description" content="44 maps from the #30DayMapChallenge, 2025 and 2026. Remote sensing and GIS, mostly over Israel.">
+<meta property="og:image" content="https://geose.github.io/30daymapchallenge/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="30 Day Map Challenge · Shelly Elbaz">
+<meta name="twitter:description" content="44 maps from the #30DayMapChallenge, 2025 and 2026.">
+<meta name="twitter:image" content="https://geose.github.io/30daymapchallenge/preview.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;700&family=IBM+Plex+Sans+Hebrew:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a night gallery for satellite maps; quiet walls, the prints glow
+   IDEA: a light-table wall where each day's map hangs at its own proportions
+   PICTURE: one featured map (2025, day 6) hung large beside the title
+   COLOUR and TYPE: near-black wall, pale ink, one topo-magenta accent; IBM Plex Condensed + Plex Hebrew
+   LAYOUT: title band with featured map, sticky year bar, justified rows per year, dark lightbox */
+:root{color-scheme:dark;--bg:#0b0e12;--wall:#11161c;--ink:#e8edf2;--mute:#8d99a6;--line:#232c36;--acc:#e0457b;--acc2:#ff7aa6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans","IBM Plex Sans Hebrew",system-ui,sans-serif;overflow-x:clip}
+html[lang=he] body{font-family:"IBM Plex Sans Hebrew","IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"IBM Plex Sans Condensed","IBM Plex Sans Hebrew",sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 max(4vw,16px)}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:clamp(24px,4vw,56px) 0 clamp(28px,4vw,48px)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:clamp(24px,4vw,48px)}
+.tag{font-size:14px;color:var(--mute)}
+.lang{background:transparent;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer}
+.lang:hover{border-color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,5vw,72px);align-items:end}
+h1{font-size:clamp(36px,5.4vw,52px);font-weight:700}
+.by{font-size:17px;color:#c8d1da;margin:14px 0 18px}
+.intro{color:var(--mute);max-width:58ch;margin:0 0 22px}
+.intro a{color:var(--ink);text-underline-offset:3px;text-decoration-color:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px}
+.links a{text-underline-offset:4px;text-decoration-color:var(--line)}
+.links a:hover{text-decoration-color:var(--acc)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.feat{display:block;border:0;padding:0;background:none;cursor:pointer;text-align:start;position:relative}
+.feat img{width:100%;max-height:min(58vh,520px);object-fit:cover;display:block;border-radius:2px}
+.feat span{display:block;padding-top:10px;font-size:14px;color:var(--mute)}
+.feat span b{display:block;font:700 18px "IBM Plex Sans Condensed","IBM Plex Sans Hebrew",sans-serif;color:var(--ink)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <span class="tag" data-t="tag">#30DayMapChallenge · November 2025 and 2026</span>
+      <button class="lang" id="lang" type="button">עברית</button>
+    </div>
+    <div class="hero">
+      <div>
+        <h1 data-t="h1">Thirty Day Map Challenge</h1>
+        <p class="by" data-t="by">Maps by Shelly Elbaz · Remote sensing &amp; GIS</p>
+        <p class="intro" data-t="intro">Maps I made for the #30DayMapChallenge in 2025 and 2026: a chance to try different styles, and mostly to have fun. Open any map to see it in full and read how it was made.</p>
+        <nav class="links">
+          <a href="https://x.com/ShellyElbazZ" data-t="lx">Posts on X</a>
+          <a href="https://github.com/GeoSE">GitHub</a>
+          <a href="https://isrcartogis.github.io/30daymapchallenge_2026/gallery.html" data-t="li">IsrCartoGIS gallery</a>
+          <a href="https://30daymapchallenge.com/" data-t="lc">The challenge</a>
+        </nav>
+      </div>
+      <button class="feat" id="feat" type="button"></button>
+    </div>
+  </div>
+</header>
+
+<style>
+.yb{position:sticky;top:0;z-index:5;background:rgba(11,14,18,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-block:1px solid var(--line)}
+.yb .wrap{display:flex;gap:6px;align-items:center;min-height:56px;flex-wrap:wrap}
+.yb a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;font-weight:500}
+.yb a:hover{background:var(--wall)}
+.yb a span{color:var(--mute);font-weight:400;margin-inline-start:6px;font-size:14px}
+.yr{padding:clamp(28px,4vw,56px) 0 8px}
+.yh{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.yh h2{font-size:clamp(40px,6vw,52px);font-weight:700}
+.yh p{margin:0;color:var(--mute)}
+.jg{display:flex;flex-wrap:wrap;gap:22px 16px}
+.jg::after{content:"";flex-grow:9999}
+.it{flex:calc(var(--r) * 100) 1 calc(var(--r) * var(--rh,250px));max-width:calc(var(--r) * 420px);background:none;border:0;padding:0;text-align:start;cursor:pointer;display:block}
+.ph{display:block;aspect-ratio:var(--r);background:var(--wall);position:relative;overflow:hidden;border-radius:2px}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.it:hover .ph img{transform:scale(1.03)}
+.bd{position:absolute;top:8px;inset-inline-end:8px;background:rgba(11,14,18,.82);color:var(--ink);font-size:13px;padding:2px 8px;border-radius:2px}
+.cap{display:grid;gap:1px;padding-top:9px}
+.cap b{font:700 16px/1.25 "IBM Plex Sans Condensed","IBM Plex Sans Hebrew",sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cap span{font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cap em{font-style:normal;color:var(--acc2)}
+@media(max-width:600px){.jg{gap:18px 10px}.it{--rh:140px}.yb a{padding:0 10px}}
+</style>
+<nav class="yb" aria-label="Years"><div class="wrap" id="yb"></div></nav>
+<main id="years"></main>
+
+<style>
+dialog{border:0;padding:0;max-height:100dvh;overflow:auto;overscroll-behavior:contain;width:100%;max-width:min(1280px,96vw);background:#0d1116;color:var(--ink);box-shadow:0 40px 100px rgba(0,0,0,.7)}
+dialog::backdrop{background:rgba(3,5,8,.9)}
+.dl{display:grid;grid-template-columns:minmax(0,1fr) 340px}
+.pic{background:#000;display:grid;place-items:center;min-height:min(70vh,560px);position:relative}
+.pic img,.pic video{max-width:100%;max-height:86vh;display:block}
+.meta{padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:14px;border-inline-start:1px solid var(--line)}
+.k{font-size:14px;color:var(--acc2);font-weight:500}
+.meta h3{font-size:clamp(24px,2.4vw,30px)}
+.meta p{margin:0;color:#c8d1da}
+.cr{font-size:14px;color:var(--mute)}
+.by2{font-size:14px;color:var(--mute)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.acts a,.acts button{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:3px;border:1px solid var(--line);background:transparent;text-decoration:none;cursor:pointer;font-size:15px}
+.acts a:hover,.acts button:hover{border-color:var(--mute)}
+.acts .pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.nv{display:flex;gap:8px;margin-top:auto;padding-top:8px}
+.nv button{flex:1;min-height:44px;border:1px solid var(--line);background:var(--wall);border-radius:3px;cursor:pointer}
+.nv button:disabled{opacity:.35;cursor:default}
+.x{position:absolute;top:10px;inset-inline-end:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#0b0e12;font-size:24px;cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:860px){.dl{grid-template-columns:minmax(0,1fr)}.meta{border-inline-start:0;border-top:1px solid var(--line)}.pic{min-height:240px}}
+</style>
+<dialog id="dlg" aria-labelledby="dt">
+  <button class="x" id="cls" type="button" aria-label="Close">×</button>
+  <div class="dl">
+    <div class="pic" id="pic"></div>
+    <div class="meta">
+      <span class="k" id="dk"></span>
+      <h3 id="dt"></h3>
+      <span class="by2" id="dby"></span>
+      <p id="dd"></p>
+      <span class="cr" id="dc"></span>
+      <div class="acts" id="acts"></div>
+      <div class="nv"><button type="button" id="prev"></button><button type="button" id="next"></button></div>
+    </div>
+  </div>
+</dialog>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:32px 0 48px;margin-top:48px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer><div class="wrap">
+  <span data-t="foot">Themes by the #30DayMapChallenge. Maps © Shelly Elbaz.</span>
+  <a href="https://30daymapchallenge.com/galleries/" data-t="lg">More galleries from around the world</a>
+</div></footer>
+
+<script>
+const DATA = {"2025":[{"day":1,"img":"2025/images/day01.webp","tools":[],"title":{"en":"River Point Cloud","he":"River Point Cloud"},"desc":{"en":"LiDAR point cloud visualization of a river environment, showing terrain and vegetation structure.","he":"הדמיה של ענן נקודות LiDAR בסביבת נחל, שמציגה את מבנה השטח והצומח."},"credits":{"en":"Data: LiDAR point cloud.","he":"נתונים: ענן נקודות LiDAR."},"full":"2025/full/day01.png"},{"day":2,"img":"2025/images/day02.webp","tools":[],"title":{"en":"Shoreline Retreat of the Dead Sea (1984–2021)","he":"Shoreline Retreat of the Dead Sea (1984–2021)"},"desc":{"en":"Mapping the retreat of the Dead Sea shoreline from 1984 to 2021 using Landsat and Sentinel-2 data.","he":"מיפוי נסיגת קו החוף של ים המלח בין 1984 ל-2021, על בסיס נתוני Landsat ו-Sentinel-2."},"credits":{"en":"Data: Landsat and Sentinel-2.","he":"נתונים: Landsat ו-Sentinel-2."},"full":"2025/full/day02.png"},{"day":3,"img":"2025/images/day03.webp","tools":[],"title":{"en":"NDVI-Based Vegetation Classification","he":"NDVI-Based Vegetation Classification"},"desc":{"en":"Vegetation mapping in Nahal Tzichor derived from Sentinel-2, using a median summer NDVI threshold.","he":"מיפוי צומח בנחל ציחור מנתוני Sentinel-2, לפי סף של חציון NDVI בקיץ."},"credits":{"en":"Data: Sentinel-2.","he":"נתונים: Sentinel-2."},"full":"2025/full/day03.png"},{"day":4,"img":"2025/images/day04.webp","tools":[],"title":{"en":"Coastal Sand Mapping","he":"Coastal Sand Mapping"},"desc":{"en":"Mapping coastal sand along the Mediterranean shoreline using Sentinel-2 imagery and the NDESI index.","he":"מיפוי חולות חוף לאורך חוף הים התיכון, מתצלומי Sentinel-2 ובעזרת המדד NDESI."},"credits":{"en":"Data: Sentinel-2.","he":"נתונים: Sentinel-2."},"full":"2025/full/day04.png"},{"day":5,"img":"2025/images/day05.webp","tools":[],"title":{"en":"Lithology of Southern Israel (2000–2007)","he":"Lithology of Southern Israel (2000–2007)"},"desc":{"en":"Lithologic mapping of southern Israel using ASTER SWIR/TIR imagery. The RGB composite highlights kaolinite, calcite and quartz.","he":"מיפוי ליתולוגי של דרום הארץ מתצלומי ASTER בתחומי SWIR ו-TIR. הרכב ה-RGB מדגיש קאוליניט, קלציט וקוורץ."},"credits":{"en":"Data: ASTER. Code from Amirhossein Ahrari, with minor adjustments.","he":"נתונים: ASTER. קוד של Amirhossein Ahrari, עם התאמות קלות."},"full":"2025/full/day05.png"},{"day":6,"img":"2025/images/day06.webp","tools":[],"title":{"en":"Seasonal NDVI Dimensions","he":"Seasonal NDVI Dimensions"},"desc":{"en":"Seasonal NDVI composite from Sentinel-2, 2024, in the northwestern Negev (R = summer, G = spring, B = winter). Each pixel shows the seasonal maximum greenness, revealing multidimensional vegetation patterns over time.","he":"הרכב NDVI עונתי מ-Sentinel-2 לשנת 2024 בצפון-מערב הנגב (אדום = קיץ, ירוק = אביב, כחול = חורף). כל פיקסל מציג את ערך הירוקות המרבי בכל עונה, וכך נחשפים דפוסי הצומח לאורך השנה."},"credits":{"en":"Data: Sentinel-2 (2024).","he":"נתונים: Sentinel-2 (2024)."},"full":"2025/full/day06.png"},{"day":7,"img":"2025/images/day07.webp","tools":[],"title":{"en":"Potential Nesting Accessibility for Sea Turtles","he":"Potential Nesting Accessibility for Sea Turtles"},"desc":{"en":"Mapping the potential nesting accessibility of sea turtles on coastal sands. Beach width is estimated under current conditions (0.75 m) and a +1.9 m sea-level rise scenario.","he":"מיפוי הנגישות האפשרית של צבי ים לקינון בחולות החוף. רוחב החוף הוערך בתנאים הנוכחיים (0.75 מ') ובתרחיש של עליית מפלס הים ב-1.9 מ'."},"credits":{"en":"","he":""},"full":"2025/full/day07.png"},{"day":8,"img":"2025/images/day08.webp","tools":[],"title":{"en":"Isfiya · Daliyat al-Karmel","he":"Isfiya · Daliyat al-Karmel"},"desc":{"en":"Isfiya and Daliyat al-Karmel, Mount Carmel: a (peri-)urban map.","he":"עספיא ודלית אל-כרמל שעל הכרמל: מפה (פרי-)עירונית."},"credits":{"en":"","he":""},"full":"2025/full/day08.png"},{"day":9,"img":"2025/images/day09.webp","tools":[],"title":{"en":"Hand-Drawn Triangulation","he":"Hand-Drawn Triangulation"},"desc":{"en":"Hand-drawn triangulation over contoured mountainous terrain. Totally not to scale or accurate.","he":"טריאנגולציה מצוירת ביד על גבי שטח הררי עם קווי גובה. בכלל לא בקנה מידה ולא מדויק."},"credits":{"en":"Pencil on paper.","he":"עיפרון על נייר."},"full":"2025/full/day09.jpg"},{"day":10,"img":"2025/images/day10.webp","video":"2025/videos/day10.mp4","tools":[],"title":{"en":"Tropospheric NO₂","he":"Tropospheric NO₂"},"desc":{"en":"Monthly tropospheric NO₂ concentrations, 2022–2024, from Sentinel-5P TROPOMI. Seasonal shifts reveal winter peaks and summer lows in air pollution.","he":"ריכוזים חודשיים של NO₂ בטרופוספרה, 2022–2024, מ-Sentinel-5P TROPOMI. השינויים העונתיים חושפים שיאים של זיהום אוויר בחורף ושפל בקיץ."},"credits":{"en":"Data: Sentinel-5P TROPOMI.","he":"נתונים: Sentinel-5P TROPOMI."}},{"day":11,"img":"2025/images/day11.webp","tools":[],"title":{"en":"Sea of Galilee","he":"Sea of Galilee"},"desc":{"en":"Average NDWI for October 2025 over the Sea of Galilee, from Sentinel-2. Just water, land… and a small island.","he":"ממוצע NDWI לאוקטובר 2025 מעל הכנרת, מ-Sentinel-2. רק מים, יבשה… ואי קטן."},"credits":{"en":"Data: Sentinel-2.","he":"נתונים: Sentinel-2."},"full":"2025/full/day11.png"},{"day":12,"img":"2025/images/day12.webp","tools":[],"title":{"en":"Back to Darkness","he":"Back to Darkness"},"desc":{"en":"VIIRS nighttime radiance in 2025 compared with a simulated 2125 scenario of large-scale dark-sky initiatives and reduced artificial lighting across Israel.","he":"השוואה בין עוצמת אורות הלילה של VIIRS ב-2025 לבין תרחיש מדומה ל-2125, עם יוזמות שמיים חשוכים רחבות היקף ותאורה מלאכותית מופחתת ברחבי הארץ."},"credits":{"en":"Data: VIIRS DNB, median nighttime radiance.","he":"נתונים: VIIRS DNB, חציון עוצמת אורות הלילה."},"full":"2025/full/day12.png"},{"day":13,"img":"2025/images/day13.webp","tools":[],"title":{"en":"ISO Cluster Classification of the Jordan River Area","he":"ISO Cluster Classification of the Jordan River Area"},"desc":{"en":"Unsupervised ISO cluster classification (10 classes) applied to a single Sentinel-2 image over the Jordan River.","he":"סיווג לא מונחה ISO Cluster (10 מחלקות) על תמונת Sentinel-2 יחידה מעל נהר הירדן."},"credits":{"en":"Data: Sentinel-2.","he":"נתונים: Sentinel-2."},"full":"2025/full/day13.png"},{"day":14,"img":"2025/images/day14.webp","tools":[],"title":{"en":"Tel Aviv Metropolitan Roads","he":"Tel Aviv Metropolitan Roads"},"desc":{"en":"The Tel Aviv metropolitan road network, built from OpenStreetMap data.","he":"רשת הכבישים של מטרופולין תל אביב, מנתוני OpenStreetMap."},"credits":{"en":"Data: OpenStreetMap.","he":"נתונים: OpenStreetMap."},"full":"2025/full/day14.png"},{"day":15,"img":"2025/images/day15.webp","tools":[],"next":{"year":2026,"day":12},"title":{"en":"A Geographic Rorschach of Burn Scars","he":"A Geographic Rorschach of Burn Scars"},"desc":{"en":"Selected burn scars from Israel, mapped with the RdNBR index from Sentinel-2. Their shapes ended up looking like a Rorschach inkblot test for wildfire mappers.","he":"צלקות שריפה נבחרות מישראל, שמופו בעזרת המדד RdNBR מ-Sentinel-2. הצורות שלהן יצאו כמו מבחן רורשאך למפי שריפות."},"credits":{"en":"Data: Sentinel-2.","he":"נתונים: Sentinel-2."},"full":"2025/full/day15.png"},{"day":16,"img":"2025/images/day16.webp","tools":[],"title":{"en":"VIIRS Median Night Radiance (2025)","he":"VIIRS Median Night Radiance (2025)"},"desc":{"en":"Hexagon-aggregated VIIRS median radiance: a cell-based view of nighttime brightness.","he":"חציון עוצמת אורות הלילה של VIIRS, מצורף לרשת משושים: מבט מבוסס-תאים על בהירות הלילה."},"credits":{"en":"Data: VIIRS (2025).","he":"נתונים: VIIRS (2025)."},"full":"2025/full/day16.png"},{"day":17,"img":"2025/images/day17.webp","tools":[],"title":{"en":"Haifa Division","he":"Haifa Division"},"desc":{"en":"A Joy Division–style terrain map of Haifa, made with a new tool (for an old trend).","he":"מפת תבליט של חיפה בסגנון Joy Division, שנעשתה עם כלי חדש (לטרנד ישן)."},"credits":{"en":"","he":""},"full":"2025/full/day17.png"},{"day":18,"img":"2025/images/day18.webp","tools":[],"title":{"en":"Out of This World","he":"Out of This World"},"desc":{"en":"A volcanic planet in a distant galaxy, captured in Sentinel-1 SAR RGB… or, well, it's actually South Georgia.","he":"כוכב לכת געשי בגלקסיה רחוקה, בהרכב RGB של מכ\"ם Sentinel-1… או, טוב, בעצם זה האי ג'ורג'יה הדרומית."},"credits":{"en":"Data: Copernicus Browser (Sentinel-1 IW, 1 October 2025).","he":"נתונים: Copernicus Browser (Sentinel-1 IW, 1 באוקטובר 2025)."},"full":"2025/full/day18.jpg"},{"day":19,"img":"2025/images/day19.webp","tools":["ArcGIS Pro"],"next":{"year":2026,"day":22},"title":{"en":"The Misfitted World","he":"The Misfitted World"},"desc":{"en":"Using the Misfits Fiend Skull to demonstrate how different map projections distort space.","he":"גולגולת ה-Fiend של להקת Misfits מדגימה איך היטלים שונים מעוותים את המרחב."},"credits":{"en":"Map: ArcGIS Pro.","he":"מפה: ArcGIS Pro."},"full":"2025/full/day19.png"},{"day":20,"img":"2025/images/day20.webp","tools":[],"title":{"en":"Baniyas Oil Spill Drift","he":"Baniyas Oil Spill Drift"},"desc":{"en":"Tracking the 2021 Baniyas oil spill with Sentinel-1 SAR: a massive slick drifting from Syria into the Mediterranean.","he":"מעקב אחר דליפת הנפט מבניאס ב-2021 בעזרת מכ\"ם Sentinel-1: כתם עצום שנסחף מסוריה אל הים התיכון."},"credits":{"en":"Data: Sentinel-1 (August 2021).","he":"נתונים: Sentinel-1 (אוגוסט 2021)."},"full":"2025/full/day20.png"},{"day":22,"img":"2025/images/day22.webp","tools":[],"title":{"en":"Natural Earth","he":"Natural Earth"},"desc":{"en":"","he":""},"credits":{"en":"","he":""},"full":"2025/full/day22.png"},{"day":23,"img":"2025/images/day23.webp","video":"2025/videos/day23.mp4","tools":[],"title":{"en":"Five-Minute Map Challenge Guide","he":"Five-Minute Map Challenge Guide"},"desc":{"en":"Workflow demo: making my Day 13 “10-minute map”, step by step.","he":"הדגמת תהליך עבודה: איך הכנתי את “המפה בעשר דקות” של יום 13, שלב אחר שלב."},"credits":{"en":"","he":""}}],"2026":[{"day":1,"img":"2026/images/day01.webp","tools":["Python","ArcGIS Pro"],"title":{"en":"Constellation of Summits","he":"Constellation of Summits"},"desc":{"en":"Peaks around Jerusalem and Beit Shemesh, mapped from a 10 m elevation model. Pink marks all peaks; purple marks the more distinct summits, with at least 20 m of topographic prominence.","he":"פסגות סביב ירושלים ובית שמש, ממודל גבהים ברזולוציה של 10 מטרים. בוורוד כל השיאים המקומיים, ובסגול פסגות בולטות יותר, שצריך לרדת מהן לפחות 20 מטר בדרך לשטח גבוה יותר. המפה מדגישה בולטות ביחס לסביבה, ולא רק גובה מעל פני הים."},"credits":{"en":"Data: ~10 m DEM. Peak and topographic-prominence analysis: Python. Map: ArcGIS Pro.","he":"נתונים: מודל גבהים (DEM) ברזולוציה של כ־10 מטרים. עיבוד וניתוח פסגות ובולטות טופוגרפית: Python. מפה: ArcGIS Pro."},"full":"2026/full/day01.png"},{"day":2,"img":"2026/images/day02.webp","tools":["ArcGIS Pro"],"title":{"en":"The Small Crater","he":"עץ הידרולוגי במכתש הקטן"},"desc":{"en":"The branching stream network of the Small Crater (HaMakhtesh HaKatan), Israel.","he":"רשת הנחלים המסתעפת של המכתש הקטן, בסדרים שונים."},"credits":{"en":"Data: Survey of Israel streams layer. Map: ArcGIS Pro.","he":"שכבת נחלים של מפ\"י. מפה: ArcGIS Pro."},"full":"2026/full/day02.png"},{"day":3,"img":"2026/images/day03.webp","tools":["ArcGIS Pro"],"title":{"en":"The Decline of the Dead Sea","he":"נסיגת ים המלח"},"desc":{"en":"Tracing the shrinking northern basin of the Dead Sea in 1984, 2004 and 2025 using Landsat imagery and MNDWI, in a retro VHS aesthetic.","he":"שלושה פוליגונים מציגים את התכווצות האגן הצפוני של ים המלח בשנים 1984, 2004 ו-2025, על בסיס תצלומי לווייני Landsat ומדד המים MNDWI, בעיצוב רטרו בהשראת קלטות VHS."},"credits":{"en":"Data: Landsat 5, 8 and 9 (USGS/NASA). Map: ArcGIS Pro.","he":"תצלומי לווייני Landsat 5, 8 ו-9 (USGS/NASA). מפה: ArcGIS Pro."},"full":"2026/full/day03.png"},{"day":4,"img":"2026/images/day04.webp","tools":["Python","ArcGIS Pro","Claude"],"title":{"en":"Heavy Ground","he":"Heavy Ground"},"desc":{"en":"The geography of my listening history, styled like a metal album cover. Cone heights show artist counts in equal-area 10,000 km² cells. Genres outside the theme were excluded.","he":"הגאוגרפיה המוזיקלית שלי בעיצוב של אלבום מטאל. גובה החרוטים מציין את מספר האמנים בתאים שווי-שטח של 10,000 קמ״ר. סגנונות מוזיקה שלא תאמו את התמה לא נכללו."},"credits":{"en":"Data: artists I follow on Spotify, my own music collection and YouTube. Claude filled in each artist's home city and helped with the labels. Processing: Python. Map: ArcGIS Pro.","he":"נתונים: רשימת אמנים שאני עוקב אחריהם מספוטיפיי, מאוסף מוזיקה פרטי ומיוטיוב. Claude השלים את עיר ההקמה/פעילות של כל אמן וסייע בתוויות המפה. עיבוד נתונים: Python. מפה: ArcGIS Pro."},"full":"2026/full/day04.png"},{"day":5,"img":"2026/images/day05.webp","tools":["Google Earth Engine","ArcGIS Pro"],"title":{"en":"A Clear View","he":"מבט נקי"},"desc":{"en":"From the Mediterranean to the Dead Sea: how often Sentinel-2 captured clear views of the ground, July–October 2026, using Cloud Score+. Darker blue marks a higher share of clear observations.","he":"המפה מציגה באילו מקומות Sentinel-2 מצליח לראות את הקרקע בבירור לעיתים קרובות יותר, מחוף הים התיכון ועד ים המלח (יולי–אוקטובר 2026, ברמת הפיקסל). כחול כהה מציין שיעור גבוה יותר של תצפיות נקיות, לפי מדד האיכות Cloud Score+."},"credits":{"en":"Data: Sentinel-2 (Copernicus, ESA) and Google's Cloud Score+. Analysis: Google Earth Engine. Map: ArcGIS Pro.","he":"נתונים: תצלומי Sentinel-2 (Copernicus, ESA) ומדד איכות התצפית Cloud Score+ של Google. עיבוד וניתוח: Google Earth Engine. עיצוב המפה: ArcGIS Pro."},"full":"2026/full/day05.png"},{"day":6,"img":"2026/images/day06.webp","tools":["Google Earth Engine","Claude"],"by":{"en":"with Claude","he":"עם Claude"},"title":{"en":"Palestine Today, 1946","he":"מפת ארץ ישראל 1946"},"desc":{"en":"Reviving a 1946 “Palestine Today – The Land of Israel” map with Claude and elevation data. The original map image was very low-resolution.","he":"מפת “Palestine Today – ארץ ישראל” משנת 1946, משולבת עם נתוני גובה בעזרת Claude. תמונת המפה המקורית הייתה ברזולוציה נמוכה מאוד."},"credits":{"en":"Original map: “Palestine Today”, ed. Meyer Breen, Palmap, New York, 1946 (low-resolution copy from the Kedem site). Elevation: Copernicus DEM GLO-30 via Google Earth Engine. Processing: Claude.","he":"מפה מקורית: “Palestine Today”, בעריכת Meyer Breen, הוצאת Palmap, ניו יורק, 1946; גרסה ברזולוציה גסה מאתר קדם. נתוני גובה: Copernicus DEM GLO-30, באמצעות Google Earth Engine. עיבוד: Claude."},"full":"2026/full/day06.jpg"},{"day":7,"img":"2026/images/day07.webp","tools":["ArcGIS Pro"],"title":{"en":"Phytoplankton Along the Mediterranean","he":"כלורופיל בים התיכון"},"desc":{"en":"Phytoplankton in the eastern Mediterranean: the maximum chlorophyll-a concentration at each pixel, 1 August to 29 October 2026, from Copernicus Marine satellite data.","he":"ערכי השיא של כלורופיל-a בכל פיקסל במזרח הים התיכון (מדד עקיף לפיטופלנקטון), 1 באוגוסט עד 29 באוקטובר 2026, כפי שנקלטו מלוויינים."},"credits":{"en":"Data: Copernicus Marine, daily multi-sensor Mediterranean chlorophyll-a product, 1 km. Maximum values and map: ArcGIS Pro.","he":"מקור הנתונים: Copernicus Marine, מוצר כלורופיל-a יומי רב־חיישני לים התיכון, ברזולוציה של 1 ק״מ. חישוב ערכי המקסימום ויצירת המפה: ArcGIS Pro."},"full":"2026/full/day07.png"},{"day":8,"img":"2026/images/day08.webp","tools":["Google Earth Engine","ArcGIS Pro"],"title":{"en":"Taranaki: Silent. Never Asleep.","he":"(יצא) דיסטופיה"},"desc":{"en":"I aimed for utopia and ended up with dystopia. Mount Taranaki, New Zealand: terrain-based flow paths styled as lava, with points depicting an eruption and rain. The clouds and shadows are PNG images.","he":"כיוונתי לאוטופיה ויצאה דיסטופיה. הר טרנאקי בניו זילנד, עם נתיבי זרימה שחושבו לפי DEM ועוצבו כלבה, נקודות שמדמות התפרצות מלוע ההר וגשם סגול. כל האלמנטים הם ישויות גאוגרפיות, מלבד העננים והצל שלהם, שהם PNG."},"credits":{"en":"Data: Mount Taranaki DEM from Google Earth Engine. Analysis, design and display: ArcGIS Pro. Clouds from the web.","he":"נתונים: מודל גבהים של הר טרנאקי מ-Google Earth Engine. ניתוח, עיצוב ותצוגה: ArcGIS Pro. עננים מהרשת."},"full":"2026/full/day08.png"},{"day":9,"img":"2026/images/day09.webp","tools":["Python","ArcGIS Pro"],"title":{"en":"Streets & Fields","he":"רחובות ושדות"},"desc":{"en":"Urban and rural landscapes from Sentinel-2 imagery (2 November 2026), reimagined with Van Gogh-inspired brushstrokes.","he":"נופים עירוניים וכפריים מתצלומי Sentinel-2 (2.11.2026), בעיבוד של משיכות מכחול בהשראת ואן גוך."},"credits":{"en":"Data: Sentinel-2 (Copernicus, ESA). Processing: Python. Map: ArcGIS Pro.","he":"נתונים: תצלומי Sentinel-2 (Copernicus, ESA). עיבוד: Python. מפה: ArcGIS Pro."},"full":"2026/full/day09.png"},{"day":10,"img":"2026/images/day10.webp","tools":["ChatGPT"],"by":{"en":"by ChatGPT, prompted by Shelly Elbaz","he":"ChatGPT, בפרומפט של שלי אלבז"},"title":{"en":"Trans-Europe Express","he":"Trans-Europe Express"},"desc":{"en":"The prompt: “Create a map inspired by the song Trans-Europe Express by KRAFTWERK. The map should be minimalist, elegant and uncluttered. The colour palette should reflect the colours of the band’s albums (red, black, white, light blue).”","he":"הפרומפט: “צור מפה בהשראת השיר Trans-Europe Express של KRAFTWERK. המפה צריכה להיות מינימליסטית, אלגנטית ולא עמוסה. פלטת הצבעים צריכה לשקף את הצבעים שיש באלבומים של ההרכב (אדום, שחור, לבן, תכלת).”"},"credits":{"en":"ChatGPT","he":"ChatGPT"},"full":"2026/full/day10.png"},{"day":11,"img":"2026/images/day11.webp","tools":["Google Earth Engine","ArcGIS Pro"],"title":{"en":"Signal vs. Noise","he":"Signal vs. Noise"},"desc":{"en":"Nighttime lights from VIIRS satellite data, 2019–2024. Green represents noise (short-term fluctuations), while blue and orange show the direction of longer-term change (dimming and brightening).","he":"תאורת לילה מלוויין VIIRS ב-2019–2024. ירוק מייצג רעש (תנודתיות קצרת טווח); כחול וכתום מייצגים את כיוון השינוי המתמשך לאורך התקופה (התעמעמות והתבהרות)."},"credits":{"en":"Data: VIIRS night lights (2019–2024). Analysis: Google Earth Engine. Map: ArcGIS Pro.","he":"מקור: תאורת לילה מלוויין VIIRS (2019–2024). ניתוח: Google Earth Engine. מפה: ArcGIS Pro."},"full":"2026/full/day11.png"},{"day":12,"img":"2026/images/day12.webp","tools":["Google Earth Engine","ArcGIS Pro"],"title":{"en":"A Geographic Rorschach of Burn Scars","he":"שריפות ככתמי רורשאך"},"desc":{"en":"A 2026 update of fire scars in Israel resembling Rorschach inkblots. Each polygon is a real burned area mapped with Sentinel-2. The shapes are real, but the scales vary.","he":"עדכון 2026 של אוסף צלקות שריפה מישראל, שנראות כמו כתמי רורשאך. כל פוליגון מציג שטח שנשרף ומופה באמצעות Sentinel-2. הצורות אמיתיות, קנה המידה שונה."},"credits":{"en":"Data: Sentinel-2 (Copernicus/ESA). Mapping: Google Earth Engine. Map: ArcGIS Pro.","he":"נתונים: Sentinel-2 (Copernicus/ESA). מיפוי: Google Earth Engine. מפה: ArcGIS Pro."},"full":"2026/full/day12.png"},{"day":14,"img":"2026/images/day14.webp","video":"2026/videos/day14.mp4","tools":["Claude"],"by":{"en":"with Claude","he":"עם Claude"},"title":{"en":"The Paradox","he":"הפרדוקס"},"desc":{"en":"Borges imagined a perfect 1:1 map of an empire. Umberto Eco pointed out the paradox: to represent reality completely, the map must include itself, and so on, creating an infinite recursion, as this animation shows.","he":"בסיפורו “על הדיוק במדע” בורחס דמיין מפה מושלמת של אימפריה בקנה מידה 1:1. מבין רבים שדנו במשמעויות הסיפור אהבתי את ההתייחסות של אומברטו אקו, שהצביע על הפרדוקס: כדי לייצג את המציאות בשלמותה, המפה חייבת לכלול גם את עצמה, וכך הלאה, מה שמוביל לרקורסיה אינסופית, כפי שמומחש באנימציה."},"credits":{"en":"Animation: Claude.","he":"אנימציה: Claude."}},{"day":17,"img":"2026/images/day17.webp","video":"2026/videos/day17.mp4","tools":[],"title":{"en":"The Shadows of Mount Arbel","he":"הצללים של הר ארבל"},"desc":{"en":"Shadows cast by Mount Arbel's cliffs throughout 2025, shaped by the changing position of the Sun. A Copernicus Sentinel-2 time-lapse.","he":"הצללים שמטילים מצוקי הר ארבל לאורך 2025, כפי שהם משתנים עם מיקום השמש. טיימלפס של תצלומי Copernicus Sentinel-2."},"credits":{"en":"Data: Copernicus Sentinel-2.","he":"נתונים: Copernicus Sentinel-2."}},{"day":18,"img":"2026/images/day18.webp","tools":["Google Earth Engine","ArcGIS Pro"],"title":{"en":"Null over Manicouagan","he":"Null over Manicouagan"},"desc":{"en":"Manicouagan Reservoir, Canada, mapped from Landsat imagery into three categories: water, not water, and NULL (clouds, shadows, or areas outside the satellite scene).","he":"מאגר מניקואגן (קנדה), הדמאת Landsat שסווגה לשלוש קטגוריות: מים, לא מים ו-NULL (עננות, צל או אזורים מחוץ לאריח)."},"credits":{"en":"Data: Landsat 8 (USGS/NASA). Analysis: Google Earth Engine. Map: ArcGIS Pro.","he":"נתונים: Landsat 8 (USGS/NASA). ניתוח: Google Earth Engine. מפה: ArcGIS Pro."},"full":"2026/full/day18.png"},{"day":20,"img":"2026/images/day20.webp","video":"2026/videos/day20.mp4","tools":[],"post":"https://x.com/ShellyElbazZ/status/2122396901891027327","title":{"en":"Fires in Israel","he":"שריפות בישראל"},"desc":{"en":"Wildfires in Israel, 2021–2026, month by month. Each hexagon is 1 km²; the more of it that burned, the taller and redder its column.","he":"שריפות בישראל בשנים 2021–2026, חודש אחר חודש. כל משושה מייצג קמ\"ר. ככל שחלק גדול יותר ממנו נשרף, העמודה גבוהה ואדומה יותר."},"credits":{"en":"Data: Sentinel-2, from the Israel Nature and Parks Authority's ongoing fire mapping. Music: Ranges.","he":"נתונים: מיפוי שריפות מתמשך של רט\"ג, מבוסס על הלוויין Sentinel-2. מוזיקה: Ranges."}},{"day":21,"img":"2026/images/day21.webp","tools":[],"title":{"en":"The Knot of Ben Shemen","he":"מחלף בן שמן"},"desc":{"en":"Ben Shemen Interchange, Israel, from OpenStreetMap data, in Celtic style.","he":"מחלף בן שמן מנתוני OSM (לאחר עיבוד קל) בסגנון קלטי."},"credits":{"en":"Data: OpenStreetMap.","he":"נתונים: OSM."},"full":"2026/full/day21.png"},{"day":22,"img":"2026/images/day22.webp","video":"2026/videos/day22.mp4","tools":["ArcGIS Pro","Claude"],"post":"https://x.com/ShellyElbazZ/status/2123682780542304356","title":{"en":"Misfits Projections","he":"Misfits Projections"},"desc":{"en":"An animated version of my map from last year: the Misfits skull transformed through different map projections. Every projection misfits the world in its own way.","he":"גרסה מונפשת של המפה שלי מהאתגר של השנה שעברה: גולגולת של להקת Misfits עוברת דרך היטלים שונים. כל היטל מעוות את העולם בדרך משלו."},"credits":{"en":"Original map from the 2025 challenge: ArcGIS Pro. Animation: Claude.","he":"מפה מקורית מאתגר 2025: ArcGIS Pro. אנימציה: Claude."}},{"day":25,"img":"2026/images/day25.webp","tools":[],"title":{"en":"15 Months","he":"15 חודשים"},"desc":{"en":"A Sentinel-2 NDVI time series (October 2023 to December 2024), reduced with PCA and graphically abstracted while keeping the original colours. Warm tones highlight the flooded Netofa Valley; cool tones reflect varying vegetation dynamics.","he":"הפשטה של דפוסי שינוי בבקעת בית נטופה, על בסיס סדרת זמן (NDVI, Sentinel-2, 10.2023–12.2024), לאחר PCA והפשטה גרפית, תוך שמירה על הצבעים המקוריים. גוונים חמים מדגישים אזורים שהוצפו בתקופה; גוונים קרים משקפים דינמיקה של צומח."},"credits":{"en":"Data: Sentinel-2 NDVI time series.","he":"נתונים: סדרת זמן NDVI של Sentinel-2."},"full":"2026/full/day25.png"},{"day":26,"img":"2026/images/day26.webp","tools":["Google Earth Engine","ArcGIS Pro"],"title":{"en":"Дельта Енисея · Yenisei Delta","he":"Дельта Енисея"},"desc":{"en":"The Yenisei River Delta, Russia (70°10′N 82°59′E), mapped using Landsat 8/9 imagery.","he":"דלתת נהר היניסיי, רוסיה (70°10′N 82°59′E), מהדמאות לוויין Landsat 8/9."},"credits":{"en":"Data: Landsat 8/9 (USGS/NASA). Analysis: Google Earth Engine. Map: ArcGIS Pro.","he":"נתונים: Landsat 8/9 (USGS/NASA). ניתוח: Google Earth Engine. מפה: ArcGIS Pro."},"full":"2026/full/day26.png"},{"day":27,"img":"2026/images/day27.webp","video":"2026/videos/day27.mp4","tools":["Google Earth Engine","Claude","Python"],"link":{"url":"https://claude.ai/artifact/NHdVauoQ8zz1Bp9861Eq1U","kind":"app"},"title":{"en":"Acoustic Geography","he":"Acoustic Geography"},"desc":{"en":"Letting the landscape play itself. Elevation, NDVI, NDWI and night lights along three transects (the Sea of Galilee, Beit She'an and Ramon Crater, 128 points each) become sound in real time through the Web Audio API. Four levels range from direct data sonification to a fixed musical structure. The tool opens on Level 2, where a note changes only when a value crosses a threshold: uniform landscapes sustain notes, changing landscapes create melodies. The video shows Ramon Crater at Level 2; open the tool to explore all three transects.","he":"השטח מנגן את עצמו. לאורך 3 קווי חתך (הכנרת, בית שאן ומכתש רמון) נדגמו 128 נקודות בכל קו, ולכל נקודה חושבו 4 ערכים: גובה, צמחייה (NDVI), מים (NDWI) ואורות לילה. הנגינה מתקדמת לאורך הקו, וכל ערך הופך לקול. הכלי מציג ארבע דרגות עיבוד: בראשונה הנתונים קובעים כמעט הכל (גובה הצליל, העוצמה והבהירות), ובאחרונה הם מנגנים בתוך מבנה מוזיקלי קבוע. אפשר לעבור בין הדרגות, לבודד קול ולראות על המפה ועל הגרף מה שומעים. הכלי נפתח על דרגה 2: תו חדש נשמע רק כשהערך משתנה מספיק כדי לעבור לתו הבא בסולם. שטח אחיד נשמע כצליל ארוך, ושטח משתנה נשמע כמנגינה. בסרטון: מכתש רמון בדרגה 2. מומלץ להיכנס לכלי עצמו."},"credits":{"en":"Data: Sentinel-2, Copernicus DEM, VIIRS DNB. Tools: Google Earth Engine, Web Audio API, Claude Code, JavaScript, Python. Musical inspiration: Recondite.","he":"נתונים: Sentinel-2, Copernicus DEM, VIIRS DNB. כלים: Google Earth Engine, Web Audio API, Claude Code, JavaScript, Python. השראה מוזיקלית: Recondite."}},{"day":29,"img":"2026/images/day29.webp","tools":[],"title":{"en":"Only the Grid Has Colour","he":"רק לרשת יש צבע"},"desc":{"en":"This drone photo is actually grayscale. Only the thin grid lines carry colour, and your brain fills in the rest. Yellow: camphorweed (Heterotheca). Green: shrubs.","he":"תצלום הרחפן הזה הוא בעצם בגווני אפור. רק קווי הרשת הדקים צבועים, והמוח משלים את השאר. צהוב: הטרותקה (Heterotheca). ירוק: שיחים."},"credits":{"en":"Data: drone photo. Inspired by Øyvind Kolås's (pippin) colour assimilation grid illusion.","he":"נתונים: תצלום רחפן. בהשראת אשליית רשת הטמעת הצבע של Øyvind Kolås (pippin)."},"full":"2026/full/day29.png"}]};
+const DIMS = {"2025/01":[2400,1692],"2025/02":[2400,1143],"2025/03":[2400,1692],"2025/04":[1692,2400],"2025/05":[1697,2400],"2025/06":[2400,1486],"2025/07":[2400,1553],"2025/08":[1870,2400],"2025/09":[2400,1800],"2025/10":[1920,1080],"2025/11":[1692,2400],"2025/12":[2400,1692],"2025/13":[1692,2400],"2025/14":[1692,2400],"2025/15":[2400,1692],"2025/16":[1692,2400],"2025/17":[2090,2400],"2025/18":[1920,919],"2025/19":[2400,1973],"2025/20":[2400,1692],"2025/22":[2400,1692],"2025/23":[2284,1284],"2026/01":[2400,1428],"2026/02":[2205,1732],"2026/03":[1697,2400],"2026/04":[2400,1692],"2026/05":[2400,1486],"2026/06":[2022,2400],"2026/07":[2400,1870],"2026/08":[2400,1543],"2026/09":[2400,1692],"2026/10":[1122,1402],"2026/11":[1692,2400],"2026/12":[2400,1692],"2026/14":[1080,1080],"2026/17":[1024,1024],"2026/18":[2400,2090],"2026/20":[1600,900],"2026/21":[1714,2400],"2026/22":[900,1600],"2026/25":[2400,1691],"2026/26":[1692,2400],"2026/27":[1080,1080],"2026/29":[2400,1692]};
+{
+const THEMES = {
+ 2026: [["Points","נקודות"],["Lines","קווים"],["Polygons","פוליגונים"],["Clusters","אשכולות"],["Senses: Sight","חושים: ראייה"],["Vintage","וינטג'"],["10 minute map","מפה בעשר דקות"],["Utopia","אוטופיה"],["Urban-rural","עירוני-כפרי"],["Prompting only","פרומפטים בלבד"],["Senses: Sound","חושים: שמיעה"],["Power","אנרגיה"],["Interactions","אינטראקציות"],["Borgesian map","מפה בורחסיאנית"],["Inside out","מבפנים החוצה"],["Collaborative map","מפה שיתופית"],["Light & dark","אור וחושך"],["NULL","NULL"],["Senses: Smell","חושים: ריח"],["Hexagons","משושים"],["OpenStreetMap","OpenStreetMap"],["Projections","היטלים"],["Senses: Taste","חושים: טעם"],["Network","רשת"],["Is this a map?","האם זו מפה?"],["Water","מים"],["New tool","כלי חדש"],["Senses: Feeling","חושים: מגע"],["Raster","רסטר"],["Pen & paper","עט ונייר"]],
+ 2025: [["Points","נקודות"],["Lines","קווים"],["Polygons","פוליגונים"],["My data","הנתונים שלי"],["Earth","כדור הארץ"],["Dimensions","ממדים"],["Accessibility","נגישות"],["Urban","עירוני"],["Analog","אנלוגי"],["Air","אוויר"],["Minimal map","מפה מינימליסטית"],["Map from 2125","מפה מ-2125"],["10 minute map","מפה בעשר דקות"],["OpenStreetMap","OpenStreetMap"],["Fire","אש"],["Cell","תא"],["A new tool","כלי חדש"],["Out of this world","מחוץ לעולם הזה"],["Projections","היטלים"],["Water","מים"],["Icons","אייקונים"],["Natural Earth","Natural Earth"],["Process","תהליך"],["Places and their names","מקומות ושמותיהם"],["Hexagons","משושים"],["Transport","תחבורה"],["Boundaries","גבולות"],["Black","שחור"],["Raster","רסטר"],["Makeover","מתיחת פנים"]]
+};
+const UI = {
+ en:{tag:"#30DayMapChallenge · November 2025 and 2026",h1:"Thirty Day Map Challenge",by:"Maps by Shelly Elbaz · Remote sensing & GIS",
+  intro:"Maps I made for the {h} in 2025 and 2026: a chance to try different styles, and mostly to have fun. Open any map to see it in full and read how it was made.",
+  lx:"Posts on X",li:"IsrCartoGIS gallery",lc:"The challenge",foot:"Themes by the #30DayMapChallenge. Maps © Shelly Elbaz.",lg:"More galleries from around the world",
+  maps:"maps",of:"of 30 days",day:"Day",made:"How it was made",video:"Video",app:"Interactive",upd:"Updated in",earlier:"First made in",
+  openanim:"Watch the animation",openapp:"Open the tool",view:"View on X",full:"Full resolution",prev:"← Previous",next:"Next →",sw:"עברית",swl:"Switch to Hebrew",close:"Close"},
+ he:{tag:"#30DayMapChallenge · נובמבר 2025 ו-2026",h1:"אתגר 30 ימי מיפוי",by:"מפות מאת שלי אלבז · חישה מרחוק ו-GIS",
+  intro:"המפות שהכנתי לאתגר המיפוי {h} בשנים 2025 ו-2026: הזדמנות להתנסות בסגנונות שונים, וגם פשוט ליהנות. פתחו כל מפה כדי לראות אותה במלואה ולקרוא איך היא נבנתה.",
+  lx:"הפרסומים ב-X",li:"הגלריה של IsrCartoGIS",lc:"אתר האתגר",foot:"הנושאים מאתגר #30DayMapChallenge. המפות © שלי אלבז.",lg:"גלריות נוספות מכל העולם",
+  maps:"מפות",of:"מתוך 30 ימים",day:"יום",made:"איך נבנתה",video:"סרטון",app:"אינטראקטיבי",upd:"עודכנה ב-",earlier:"גרסה ראשונה מ-",
+  openanim:"לצפייה באנימציה",openapp:"לפתיחת הכלי",view:"לצפייה ב-X",full:"רזולוציה מלאה",prev:"→ הקודמת",next:"הבאה ←",sw:"English",swl:"Switch to English",close:"סגירה"}
+};
+const YEARS = [2026, 2025];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad = d => String(d).padStart(2, "0");
+const ALL = [];
+YEARS.forEach(y => DATA[y].forEach(m => { m.year = y; m.key = y + "-" + m.day; ALL.push(m); }));
+const BY = new Map(ALL.map(m => [m.key, m]));
+ALL.forEach(m => { if (m.next) { const t = BY.get(m.next.year + "-" + m.next.day); if (t) t.prevv = {year: m.year, day: m.day}; } });
+const ratio = m => { const d = DIMS[m.year + "/" + pad(m.day)]; return d ? d[0] / d[1] : 1.4; };
+const thumb = m => m.img.replace("/images/", "/thumbs/");
+let lang = "en", cur = null;
+try { lang = localStorage.getItem("mc-lang") || (location.hash === "#he" ? "he" : "en"); } catch (e) {}
+const T = (m, k) => m[k] ? (m[k][lang] || m[k].en || "") : "";
+const theme = m => THEMES[m.year][m.day - 1][lang === "he" ? 1 : 0];
+
+let render = function(){
+  const u = UI[lang], r = document.documentElement;
+  r.lang = lang; r.dir = lang === "he" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = u[el.dataset.t]; });
+  const ip = u.intro.split("{h}");
+  document.querySelector(".intro").innerHTML = esc(ip[0]) + '<a dir="ltr" href="https://x.com/hashtag/30DayMapChallenge">#30DayMapChallenge</a>' + esc(ip[1] || "");
+  $("lang").textContent = u.sw; $("lang").setAttribute("aria-label", u.swl); $("cls").setAttribute("aria-label", u.close);
+
+
+  $("yb").innerHTML = YEARS.map(y => `<a href="#y${y}">${y}<span>${DATA[y].length} ${u.maps}</span></a>`).join("");
+
+  $("years").innerHTML = YEARS.map(y => `<section class="yr" id="y${y}"><div class="wrap">
+    <div class="yh"><h2>${y}</h2><p>${DATA[y].length} ${u.maps} ${u.of}</p></div>
+    <div class="jg">${DATA[y].map(m => {
+      const b = m.link && m.link.kind === "app" ? u.app : m.video ? "▶ " + u.video : "";
+      return `<button class="it" type="button" data-k="${m.key}" style="--r:${ratio(m).toFixed(3)}">
+        <span class="ph"><img src="${esc(thumb(m))}" alt="${esc(T(m, "title"))}" loading="lazy">${b ? `<span class="bd">${esc(b)}</span>` : ""}</span>
+        <span class="cap"><b>${esc(T(m, "title"))}</b><span><em>${m.day}</em> · ${esc(theme(m))}</span></span></button>`;
+    }).join("")}</div></div></section>`).join("");
+
+  if (cur && $("dlg").open) fill(cur);
+}
+
+function fill(key){
+  const m = BY.get(key), u = UI[lang]; cur = key;
+  $("pic").innerHTML = m.video
+    ? `<video src="${esc(m.video)}" poster="${esc(m.img)}" controls autoplay muted loop playsinline></video>`
+    : `<img src="${esc(m.img)}" alt="${esc(T(m, "title"))}">`;
+  $("dk").textContent = `${m.year} · ${u.day} ${m.day} · ${theme(m)}`;
+  $("dt").textContent = T(m, "title");
+  $("dby").textContent = m.by ? T(m, "by") : ""; $("dby").hidden = !m.by;
+  $("dd").textContent = T(m, "desc"); $("dd").hidden = !T(m, "desc");
+  $("dc").textContent = T(m, "credits"); $("dc").hidden = !T(m, "credits");
+  const a = [];
+  if (m.link) a.push(`<a class="pri" href="${esc(m.link.url)}">${m.link.kind === "app" ? u.openapp : u.openanim} ↗</a>`);
+  if (m.full) a.push(`<a href="${esc(m.full)}">${u.full} ↗</a>`);
+  if (m.post) a.push(`<a href="${esc(m.post)}">${u.view} ↗</a>`);
+  if (m.next) a.push(`<button type="button" data-go="${m.next.year}-${m.next.day}">${u.upd}${lang === "he" ? "" : " "}${m.next.year} →</button>`);
+  if (m.prevv) a.push(`<button type="button" data-go="${m.prevv.year}-${m.prevv.day}">${u.earlier}${lang === "he" ? "" : " "}${m.prevv.year}</button>`);
+  $("acts").innerHTML = a.join(""); $("acts").hidden = !a.length;
+  const i = ALL.indexOf(m);
+  $("prev").textContent = u.prev; $("next").textContent = u.next;
+  $("prev").disabled = i <= 0; $("next").disabled = i >= ALL.length - 1;
+}
+function open(key){ fill(key); const g = $("dlg"); if (!g.open) { try { g.showModal(); } catch (e) { g.setAttribute("open", ""); } } }
+function step(n){ const i = ALL.indexOf(BY.get(cur)); if (ALL[i + n]) fill(ALL[i + n].key); }
+
+document.addEventListener("click", e => {
+  const g = e.target.closest("[data-go]"); if (g) { fill(g.dataset.go); return; }
+  const t = e.target.closest("[data-k]"); if (t) open(t.dataset.k);
+});
+$("lang").addEventListener("click", () => { lang = lang === "en" ? "he" : "en"; try { localStorage.setItem("mc-lang", lang); } catch (e) {} render(); });
+$("cls").addEventListener("click", () => $("dlg").close());
+$("dlg").addEventListener("click", e => { if (e.target === $("dlg")) $("dlg").close(); });
+$("dlg").addEventListener("close", () => { $("pic").innerHTML = ""; cur = null; });
+$("prev").addEventListener("click", () => step(-1));
+$("next").addEventListener("click", () => step(1));
+document.addEventListener("keydown", e => {
+  if (!$("dlg").open) return;
+  const rtl = lang === "he";
+  if (e.key === "ArrowRight") step(rtl ? -1 : 1);
+  if (e.key === "ArrowLeft") step(rtl ? 1 : -1);
+});
+const FEAT = "2025-6";
+function featR(){ const m = BY.get(FEAT), u = UI[lang]; if (!m) return;
+  $("feat").dataset.k = m.key;
+  $("feat").innerHTML = `<img src="${esc(m.img)}" alt="${esc(T(m, "title"))}"><span><b>${esc(T(m, "title"))}</b>${m.year} · ${u.day} ${m.day} · ${esc(theme(m))}</span>`; }
+const _r = render; render = function(){ _r(); featR(); };
+render();
+}
+</script>
+</body>
+</html>
